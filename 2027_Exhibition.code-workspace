@@ -1,0 +1,26 @@
+{
+	"folders": [
+		{
+			"path": "../../Reactive_Signs_2026-main/2027_Exhibition"
+		},
+		{
+			"path": "../../Reactive_Signs_2026-main/docs"
+		},
+		{
+			"path": "../../Reactive_Signs_2026-main/library"
+		},
+		{
+			"path": "../../Reactive_Signs_2026-main/realSenseTrackerOSC"
+		},
+		{
+			"path": "../../Reactive_Signs_2026-main/scripts"
+		},
+		{
+			"path": "../../Reactive_Signs_2026-main/Team5"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "2027_Exhibition",
+		"liveServer.settings.port": 5501
+	}
+}

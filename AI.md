@@ -31,7 +31,7 @@ Be honest and specific.
 
 <!-- What did YOU decide, change, reject, or build on top of the AI's output? Which creative and technical choices were yours? -->
 
-- Both the ideas of two projects are mine, for the first project, I use the file that I had been programming in our creative coding courses, which was the assignment called Brightness and highlight which I found quite interesting, and by finding how it can go was I combined this assignment with the loops which is also one big lesson that we had learned in bits and atoms. And I made the interactive background music by myself by using the Adobe Audition and imported in to the visual studio.
+- The ideas of two projects are mine, for the first project, I use the file that I had been programming in our creative coding courses, which was the assignment called Brightness and highlight which I found quite interesting, and by finding how it can go was I combined this assignment with the loops which is also one big lesson that we had learned in bits and atoms. And I made the interactive background music by myself by using the Adobe Audition and imported in to the visual studio.
 
 
 ### Reflection
